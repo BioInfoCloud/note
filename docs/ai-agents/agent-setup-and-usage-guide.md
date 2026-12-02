@@ -589,11 +589,11 @@ npm -v
 
 #### 10.1 下载与安装
 
-注册地址：<https://www.workbuddy.cn/events/invite?inviteCode=7n7ut28ckxm>
+注册地址：https://www.workbuddy.cn/events/invite?inviteCode=zdonqt0ny36iukx
 
 也可以扫码注册：
 
-![](https://raw.githubusercontent.com/BioInfoCloud/ImageGo/main/markdownf662454d-b1c9-4420-81d7-317277fac2b0.png)
+![](https://raw.githubusercontent.com/BioInfoCloud/ImageGo/main/markdownworkbuddy-invite-poster.png)
 
 这款软件采用图形界面，安装即可使用，无需命令行操作，对新手最友好。新用户注册赠送 2000 积分，目前每日签到可获得 100 积分。
 
@@ -1170,7 +1170,7 @@ Claude Code 在运行时会按用途调用不同角色，因此这里需要为�
 | 资源 | 网址 |
 | --- | --- |
 | Node.js | <https://nodejs.org/zh-cn> |
-| WorkBuddy | <https://www.workbuddy.cn/events/invite?inviteCode=7n7ut28ckxm> |
+| WorkBuddy | <https://www.workbuddy.cn/events/invite?inviteCode=zdonqt0ny36iukx> |
 | OpenCode | <https://opencode.ai/zh> |
 | DeepSeek Harness | <https://www.deepseek.com/harness/> |
 | CC Switch | <https://ccswitch.asia/zh> |
